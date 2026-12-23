@@ -22,8 +22,9 @@ Confira meus repositórios: [github.com/tilapiaoi](https://github.com/tilapiaoi)
 
 ## 📫 Contato
 
+- **E-mail:** [andrewandtadesites@gmail.com](mailto:andrewandtadesites@gmail.com)
+- **Celular / WhatsApp:** [ +55 21 97421-1280](https://wa.me/5521974211280)
 - **GitHub:** [@tilapiaoi](https://github.com/tilapiaoi)
-
 ---
 
 *Em constante aprendizado e evolução.*
